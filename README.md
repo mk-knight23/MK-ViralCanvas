@@ -1,3 +1,5 @@
+![MK-ViralCanvas — project banner](assets/banner.svg)
+
 # MK ViralCanvas
 
 **Free browser studio for memes, social graphics, and quote cards. No signup. Open source.**
@@ -78,3 +80,8 @@ See [SECURITY.md](SECURITY.md).
 MIT — see [LICENSE](LICENSE).
 
 Built and maintained by [Kazi Musharraf](https://www.mkazi.live) (`mk-knight23`).
+
+
+## Preview
+
+![MK-ViralCanvas live screenshot](assets/screenshots/MK-ViralCanvas.png)
